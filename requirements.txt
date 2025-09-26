@@ -1,0 +1,19 @@
+fastapi
+uvicorn
+transformers
+torch
+huggingface_hub
+pydantic
+sentencepiece
+httpx
+
+spacy
+thinc
+blis
+cymem
+preshed
+murmurhash
+
+# Numpy + Scipy prebuilt wheels (skip GCC requirement)
+numpy
+scipy
